@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preload" as="image" href="images/banner-passatempos.jpg" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Lexend:wght@500;600;700;800&amp;display=swap" data-precedence="default">
+  <link rel="stylesheet" href="css/styles-D74jKWxa.css" data-precedence="default">
+  <title>Bons Tempos — +5.000 Passatempos Clássicos em um Único Aplicativo!</title>
+  <meta name="description" content="Palavras cruzadas, continhas de matemática, caça-palavras, ditados populares e milhares de outros desafios para exercitar sua mente e se divertir todos os dias!">
+  <meta property="og:title" content="Bons Tempos — +5.000 Passatempos Clássicos em um Único Aplicativo!">
+  <meta property="og:description" content="A diversão de antigamente, na palma da sua mão. 10 modalidades de jogos, letras grandes e ajustáveis, sem propagandas e sem mensalidades.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/banner-passatempos.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bons Tempos — +5.000 Passatempos Clássicos em um Único Aplicativo!">
+  <meta name="twitter:description" content="A diversão de antigamente, na palma da sua mão. 10 modalidades de jogos, letras grandes e ajustáveis, sem propagandas e sem mensalidades.">
+  <meta name="twitter:image" content="images/banner-passatempos.jpg">
+  <style>
+    html {
+      scroll-behavior: smooth;
+      font-size: 17px;
+    }
+    body {
+      font-family: 'Atkinson Hyperlegible', Arial, sans-serif;
+      line-height: 1.55;
+      letter-spacing: 0.01em;
+      color: #1f2937;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, button, [data-checkout] {
+      font-family: 'Lexend', 'Atkinson Hyperlegible', Arial, sans-serif;
+    }
+    h1 {
+      font-size: clamp(1.95rem, 4.8vw, 3.6rem) !important;
+      line-height: 1.2 !important;
+      letter-spacing: -0.01em !important;
+    }
+    p, li {
+      line-height: 1.6;
+    }
+    /* Melhor contraste e leitura para idosos em textos secundários */
+    .animate-pulse-cta {
+      background: linear-gradient(180deg, #22C55E 0%, #16A34A 58%, #15803D 100%) !important;
+      border-bottom: 4px solid #166534 !important;
+      box-shadow: 0 10px 24px rgba(22, 163, 74, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.32) !important;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.22);
+      color: #ffffff !important;
+    }
+    .animate-pulse-cta:hover {
+      background: linear-gradient(180deg, #2BD66A 0%, #1DB455 58%, #16803C 100%) !important;
+      box-shadow: 0 14px 30px rgba(22, 163, 74, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.4) !important;
+    }
+    .animate-pulse-cta:active {
+      transform: translateY(2px) !important;
+      border-bottom-width: 2px !important;
+    }
+    .text-foreground\/70,
+    .text-foreground\/75,
+    .text-foreground\/80 {
+      color: #334155 !important;
+    }
+    .text-foreground\/55,
+    .text-foreground\/60 {
+      color: #475569 !important;
+    }
+    .text-stone-600 {
+      color: #334155 !important;
+    }
+    .text-stone-700 {
+      color: #1e293b !important;
+    }
+    #faq-list p {
+      font-size: 1rem !important;
+      line-height: 1.65 !important;
+    }
+    #faq-list [data-faq-q] {
+      font-size: 1.02rem !important;
+      line-height: 1.4 !important;
+    }
+    .bt-placeholder {
+      border: 2px dashed #cbd5e1;
+      background-color: #f8fafc;
+    }
+    .bt-screens-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+    }
+    .bt-screen-card {
+      width: calc(50% - 0.5rem);
+      max-width: 240px;
+      background: #ffffff;
+      border-radius: 22px;
+      overflow: hidden;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 10px 24px rgba(5, 64, 166, 0.14);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      display: flex;
+      flex-direction: column;
+    }
+    .bt-screen-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 32px rgba(5, 64, 166, 0.2);
+    }
+    .bt-screen-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #1d4ed8;
+    }
+    .bt-screen-caption {
+      padding: 0.75rem 0.65rem;
+      text-align: center;
+      background: #ffffff;
+    }
+    .bt-screen-caption strong {
+      display: block;
+      font-family: 'Lexend', 'Atkinson Hyperlegible', Arial, sans-serif;
+      color: #0540A6;
+      font-weight: 700;
+      font-size: 0.98rem;
+      line-height: 1.3;
+    }
+    .bt-screen-caption span {
+      display: block;
+      color: #334155;
+      font-size: 0.84rem;
+      margin-top: 0.25rem;
+      line-height: 1.35;
+    }
+    @media (min-width: 768px) {
+      .bt-screens-grid {
+        gap: 1.25rem;
+      }
+      .bt-screen-card {
+        width: 225px;
+      }
+    }
+    .bt-footer-links a {
+      color: rgba(255, 255, 255, 0.9);
+      text-decoration: none;
+    }
+    .bt-footer-links a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+  </style>
+  <script>
+    window.pixelId = "lt_px_3462d546014b";
+    var a = document.createElement("script");
+    a.setAttribute("async", "");
+    a.setAttribute("defer", "");
+    a.setAttribute("src", "https://lowtrack.com.br/pixel.js");
+    document.head.appendChild(a);
+  </script>
+</head>
+<body>
+  <div class="min-h-screen bg-background text-foreground">
+    <!-- Barra fixa superior -->
+    <div class="fixed top-0 left-0 right-0 z-50 bg-[#16A34A] text-white text-center py-2.5 px-2 font-bold text-[12px] sm:text-sm md:text-base shadow-md whitespace-nowrap overflow-hidden text-ellipsis">
+      ⏰ Oferta especial até 19/12/2026
+    </div>
+
+    <!-- 01 — Hero -->
+    <section class="bg-white text-foreground pt-16 md:pt-20 pb-10 md:pb-14 px-4">
+      <div class="max-w-5xl mx-auto text-center">
+        <h1 class="text-[30px] sm:text-[41px] md:text-[80px] font-black leading-[1.15] md:leading-tight mb-4 tracking-tight text-[#0540A6]">
+          +5.000 Passatempos Clássicos em um Único Aplicativo!
+        </h1>
+        <p class="text-[15px] md:text-[17px] font-semibold text-foreground/70 mb-4 max-w-2xl mx-auto leading-relaxed">
+          Palavras cruzadas, continhas de matemática, caça-palavras, ditados populares e milhares de outros desafios para exercitar sua mente e se divertir todos os dias!
+        </p>
+
+        <div class="flex justify-center mb-6 sm:overflow-visible overflow-hidden">
+          <img
+            src="images/banner-passatempos.jpg"
+            alt="+5.000 Passatempos para Exercitar a Mente - Bons Tempos"
+            width="1024"
+            height="1024"
+            fetchpriority="high"
+            decoding="async"
+            class="w-full max-w-lg h-auto rounded-3xl shadow-2xl"
+          >
+        </div>
+
+        <ul class="bg-blue-50 border border-stone-200 rounded-2xl px-5 py-4 max-w-md mx-auto text-left space-y-2 mb-6 shadow-sm">
+          <li class="flex items-center gap-2 text-sm font-semibold text-stone-700"><span>✅</span><span>10 modalidades de jogos</span></li>
+          <li class="flex items-center gap-2 text-sm font-semibold text-stone-700"><span>✅</span><span>Mais de 5.000 atividades</span></li>
+          <li class="flex items-center gap-2 text-sm font-semibold text-stone-700"><span>✅</span><span>Desafios diferentes todos os dias</span></li>
+          <li class="flex items-center gap-2 text-sm font-semibold text-stone-700"><span>✅</span><span>Letras grandes e ajustáveis</span></li>
+          <li class="flex items-center gap-2 text-sm font-semibold text-stone-700"><span>✅</span><span>Sem propagandas</span></li>
+          <li class="flex items-center gap-2 text-sm font-semibold text-stone-700"><span>✅</span><span>Sem mensalidades</span></li>
+          <li class="flex items-center gap-2 text-sm font-semibold text-stone-700"><span>✅</span><span>Jogue quantas vezes quiser</span></li>
+        </ul>
+
+        <button
+          type="button"
+          data-scroll-offer
+          class="animate-pulse-cta inline-flex items-center justify-center whitespace-nowrap max-w-full rounded-xl font-extrabold text-white uppercase tracking-tight bg-[#16A34A] hover:bg-[#15803D] transition-all hover:-translate-y-1 hover:shadow-2xl text-[17px] sm:text-xl md:text-[27px] px-6 sm:px-9 md:px-14 py-[18px] sm:py-[22px] md:py-7"
+        >
+          QUERO MEUS PASSATEMPOS
+        </button>
+
+        <div class="flex flex-wrap justify-center gap-4 md:gap-8 mt-8 text-sm text-foreground/60">
+          <span>📱 Acesso imediato pelo WhatsApp</span>
+          <span>🔒 Compra segura</span>
+          <span>🛡️ 15 dias de garantia</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 — Benefícios do produto -->
+    <section class="pt-6 pb-4 px-4 bg-background">
+      <div class="max-w-6xl mx-auto">
+        <div class="max-w-xl mx-auto mb-2">
+          <h2 class="text-3xl md:text-4xl font-black text-center mb-4">
+            <span class="bg-gradient-to-r from-blue-700 to-blue-300 bg-clip-text text-transparent">Benefícios do produto:</span>
+          </h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 mb-4">
+            <div class="flex items-center gap-2.5 bg-white rounded-xl px-3 py-2 border border-stone-200/80 shadow-[0_1px_4px_rgba(0,0,0,0.03)] hover:-translate-y-0.5 hover:shadow-md transition-all">
+              <span class="flex-shrink-0 w-9 h-9 rounded-lg bg-gradient-to-br from-orange-50 to-amber-100 flex items-center justify-center text-lg">🧠</span>
+              <span class="font-medium text-[13px] md:text-sm text-stone-700 leading-snug">Exercite sua memória de maneira divertida.</span>
+            </div>
+            <div class="flex items-center gap-2.5 bg-white rounded-xl px-3 py-2 border border-stone-200/80 shadow-[0_1px_4px_rgba(0,0,0,0.03)] hover:-translate-y-0.5 hover:shadow-md transition-all">
+              <span class="flex-shrink-0 w-9 h-9 rounded-lg bg-gradient-to-br from-orange-50 to-amber-100 flex items-center justify-center text-lg">🧩</span>
+              <span class="font-medium text-[13px] md:text-sm text-stone-700 leading-snug">Estimule seu raciocínio lógico.</span>
+            </div>
+            <div class="flex items-center gap-2.5 bg-white rounded-xl px-3 py-2 border border-stone-200/80 shadow-[0_1px_4px_rgba(0,0,0,0.03)] hover:-translate-y-0.5 hover:shadow-md transition-all">
+              <span class="flex-shrink-0 w-9 h-9 rounded-lg bg-gradient-to-br from-orange-50 to-amber-100 flex items-center justify-center text-lg">💙</span>
+              <span class="font-medium text-[13px] md:text-sm text-stone-700 leading-snug">Aproveite seus momentos livres.</span>
+            </div>
+            <div class="flex items-center gap-2.5 bg-white rounded-xl px-3 py-2 border border-stone-200/80 shadow-[0_1px_4px_rgba(0,0,0,0.03)] hover:-translate-y-0.5 hover:shadow-md transition-all">
+              <span class="flex-shrink-0 w-9 h-9 rounded-lg bg-gradient-to-br from-orange-50 to-amber-100 flex items-center justify-center text-lg">📖</span>
+              <span class="font-medium text-[13px] md:text-sm text-stone-700 leading-snug">Relembre os passatempos de antigamente.</span>
+            </div>
+            <div class="flex items-center gap-2.5 bg-white rounded-xl px-3 py-2 border border-stone-200/80 shadow-[0_1px_4px_rgba(0,0,0,0.03)] hover:-translate-y-0.5 hover:shadow-md transition-all">
+              <span class="flex-shrink-0 w-9 h-9 rounded-lg bg-gradient-to-br from-orange-50 to-amber-100 flex items-center justify-center text-lg">🔍</span>
+              <span class="font-medium text-[13px] md:text-sm text-stone-700 leading-snug">Pratique sua concentração e atenção.</span>
+            </div>
+            <div class="flex items-center gap-2.5 bg-white rounded-xl px-3 py-2 border border-stone-200/80 shadow-[0_1px_4px_rgba(0,0,0,0.03)] hover:-translate-y-0.5 hover:shadow-md transition-all">
+              <span class="flex-shrink-0 w-9 h-9 rounded-lg bg-gradient-to-br from-orange-50 to-amber-100 flex items-center justify-center text-lg">🔠</span>
+              <span class="font-medium text-[13px] md:text-sm text-stone-700 leading-snug">Jogue com letras grandes e fáceis de visualizar.</span>
+            </div>
+            <div class="flex items-center gap-2.5 bg-white rounded-xl px-3 py-2 border border-stone-200/80 shadow-[0_1px_4px_rgba(0,0,0,0.03)] hover:-translate-y-0.5 hover:shadow-md transition-all">
+              <span class="flex-shrink-0 w-9 h-9 rounded-lg bg-gradient-to-br from-orange-50 to-amber-100 flex items-center justify-center text-lg">🎮</span>
+              <span class="font-medium text-[13px] md:text-sm text-stone-700 leading-snug">Divirta-se sem precisar baixar vários aplicativos.</span>
+            </div>
+            <div class="flex items-center gap-2.5 bg-white rounded-xl px-3 py-2 border border-stone-200/80 shadow-[0_1px_4px_rgba(0,0,0,0.03)] hover:-translate-y-0.5 hover:shadow-md transition-all">
+              <span class="flex-shrink-0 w-9 h-9 rounded-lg bg-gradient-to-br from-orange-50 to-amber-100 flex items-center justify-center text-lg">📱</span>
+              <span class="font-medium text-[13px] md:text-sm text-stone-700 leading-snug">Jogue diretamente pelo celular.</span>
+            </div>
+            <div class="flex items-center gap-2.5 bg-white rounded-xl px-3 py-2 border border-stone-200/80 shadow-[0_1px_4px_rgba(0,0,0,0.03)] hover:-translate-y-0.5 hover:shadow-md transition-all">
+              <span class="flex-shrink-0 w-9 h-9 rounded-lg bg-gradient-to-br from-orange-50 to-amber-100 flex items-center justify-center text-lg">✨</span>
+              <span class="font-medium text-[13px] md:text-sm text-stone-700 leading-snug">Encontre novos desafios todos os dias.</span>
+            </div>
+          </div>
+          <div class="text-center">
+            <button
+              type="button"
+              data-scroll-offer
+              class="animate-pulse-cta inline-flex items-center justify-center whitespace-nowrap max-w-full rounded-xl font-extrabold text-white uppercase tracking-tight bg-[#16A34A] hover:bg-[#15803D] transition-all hover:-translate-y-1 hover:shadow-2xl text-[15px] sm:text-lg md:text-xl px-5 sm:px-7 md:px-12 py-4 sm:py-[18px] md:py-[22px]"
+            >
+              QUERO COMEÇAR A JOGAR
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 — Veja alguns passatempos que você encontrará -->
+    <section class="pt-6 pb-8 px-3 bg-blue-50">
+      <div class="max-w-5xl mx-auto">
+        <h2 class="text-2xl md:text-3xl font-black text-center mb-6 text-[#0540A6]">
+          Veja alguns passatempos que você encontrará:
+        </h2>
+        <div class="bt-screens-grid">
+          <div class="bt-screen-card">
+            <img src="images/app-tela-inicial.webp" alt="Tela inicial do aplicativo Caça-Palavras com 25 temas e 5.381 palavras" loading="lazy" decoding="async">
+            <div class="bt-screen-caption">
+              <strong>Tela Inicial</strong>
+              <span>25 temas · 5.381 palavras</span>
+            </div>
+          </div>
+
+          <div class="bt-screen-card">
+            <img src="images/app-caca-palavras.webp" alt="Tela de jogo Caça-Palavras com letras grandes e coloridas" loading="lazy" decoding="async">
+            <div class="bt-screen-caption">
+              <strong>Caça-Palavras</strong>
+              <span>Letras grandes e fáceis de ler</span>
+            </div>
+          </div>
+
+          <div class="bt-screen-card">
+            <img src="images/app-temas.webp" alt="Escolha de temas: Animais, Aves, Frutas, Cidades do Brasil, Bíblia e muito mais" loading="lazy" decoding="async">
+            <div class="bt-screen-caption">
+              <strong>Temas Variados</strong>
+              <span>Animais, Frutas, Cidades, Bíblia e mais</span>
+            </div>
+          </div>
+
+          <div class="bt-screen-card">
+            <img src="images/app-desafio-diario.webp" alt="Tela de Desafio Diário com um jogo novo por dia" loading="lazy" decoding="async">
+            <div class="bt-screen-caption">
+              <strong>Desafio Diário</strong>
+              <span>Um desafio novo todos os dias</span>
+            </div>
+          </div>
+
+          <div class="bt-screen-card">
+            <img src="images/app-conquistas.webp" alt="Tela de Conquistas com medalhas e metas para desbloquear" loading="lazy" decoding="async">
+            <div class="bt-screen-caption">
+              <strong>Conquistas</strong>
+              <span>Metas e medalhas para desbloquear</span>
+            </div>
+          </div>
+
+          <div class="bt-screen-card">
+            <img src="images/app-recompensas.webp" alt="Tela de Recompensas com bônus diários de moedas" loading="lazy" decoding="async">
+            <div class="bt-screen-caption">
+              <strong>Recompensas</strong>
+              <span>Bônus diários de moedas</span>
+            </div>
+          </div>
+
+          <div class="bt-screen-card">
+            <img src="images/app-parabens.webp" alt="Tela de vitória Parabéns com novo recorde, tempo e pontuação" loading="lazy" decoding="async">
+            <div class="bt-screen-caption">
+              <strong>Vitória e Recordes</strong>
+              <span>Acompanhe tempo e pontuação</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chamada extra seção 03 -->
+    <section class="py-8 px-4 bg-background">
+      <div class="max-w-5xl mx-auto">
+        <div class="bg-white text-stone-700 rounded-3xl p-5 md:p-8 shadow-2xl border border-stone-200 text-center">
+          <h2 class="text-[24px] md:text-[29px] font-black mb-3 text-stone-800">
+            E milhares de outros desafios esperando por você!
+          </h2>
+          <p class="text-stone-600 mb-6 text-base md:text-lg max-w-2xl mx-auto leading-relaxed">
+            Todos organizados em um único aplicativo, com diferentes níveis de dificuldade para você jogar no seu próprio ritmo.
+          </p>
+          <div class="text-center">
+            <button
+              type="button"
+              data-scroll-offer
+              class="animate-pulse-cta inline-flex items-center justify-center whitespace-nowrap max-w-full rounded-xl font-extrabold text-white uppercase tracking-tight bg-[#16A34A] hover:bg-[#15803D] transition-all hover:-translate-y-1 hover:shadow-2xl text-[15px] sm:text-lg md:text-xl px-5 sm:px-7 md:px-12 py-4 sm:py-[18px] md:py-[22px]"
+            >
+              QUERO TODOS OS 5.000 PASSATEMPOS
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 — O Bons Tempos é perfeito para você que: -->
+    <section class="py-8 px-4 bg-white">
+      <div class="max-w-4xl mx-auto">
+        <h2 class="text-2xl md:text-3xl font-black text-center mb-7 text-[#0540A6]">
+          O Bons Tempos é perfeito para você que:
+        </h2>
+        <div class="grid md:grid-cols-2 gap-2.5">
+          <div class="flex items-center gap-2.5 bg-gradient-to-r from-blue-50 to-white rounded-xl px-3.5 py-2.5 border border-stone-100 shadow-[0_1px_3px_rgba(0,0,0,0.03)] hover:-translate-y-0.5 hover:shadow-md transition-all">
+            <span class="flex-shrink-0 w-6 h-6 rounded-full bg-blue-100 flex items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5 text-blue-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+            <span class="font-medium text-[13px] md:text-sm text-stone-700 leading-snug">❤️ Adora os passatempos clássicos de antigamente.</span>
+          </div>
+          <div class="flex items-center gap-2.5 bg-gradient-to-r from-blue-50 to-white rounded-xl px-3.5 py-2.5 border border-stone-100 shadow-[0_1px_3px_rgba(0,0,0,0.03)] hover:-translate-y-0.5 hover:shadow-md transition-all">
+            <span class="flex-shrink-0 w-6 h-6 rounded-full bg-blue-100 flex items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5 text-blue-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+            <span class="font-medium text-[13px] md:text-sm text-stone-700 leading-snug">🧠 Quer manter a mente ativa.</span>
+          </div>
+          <div class="flex items-center gap-2.5 bg-gradient-to-r from-blue-50 to-white rounded-xl px-3.5 py-2.5 border border-stone-100 shadow-[0_1px_3px_rgba(0,0,0,0.03)] hover:-translate-y-0.5 hover:shadow-md transition-all">
+            <span class="flex-shrink-0 w-6 h-6 rounded-full bg-blue-100 flex items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5 text-blue-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+            <span class="font-medium text-[13px] md:text-sm text-stone-700 leading-snug">🧩 Gosta de resolver desafios.</span>
+          </div>
+          <div class="flex items-center gap-2.5 bg-gradient-to-r from-blue-50 to-white rounded-xl px-3.5 py-2.5 border border-stone-100 shadow-[0_1px_3px_rgba(0,0,0,0.03)] hover:-translate-y-0.5 hover:shadow-md transition-all">
+            <span class="flex-shrink-0 w-6 h-6 rounded-full bg-blue-100 flex items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5 text-blue-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+            <span class="font-medium text-[13px] md:text-sm text-stone-700 leading-snug">☕ Procura uma diversão para os momentos livres.</span>
+          </div>
+          <div class="flex items-center gap-2.5 bg-gradient-to-r from-blue-50 to-white rounded-xl px-3.5 py-2.5 border border-stone-100 shadow-[0_1px_3px_rgba(0,0,0,0.03)] hover:-translate-y-0.5 hover:shadow-md transition-all">
+            <span class="flex-shrink-0 w-6 h-6 rounded-full bg-blue-100 flex items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5 text-blue-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+            <span class="font-medium text-[13px] md:text-sm text-stone-700 leading-snug">📖 Sente saudade das revistinhas de passatempo.</span>
+          </div>
+          <div class="flex items-center gap-2.5 bg-gradient-to-r from-blue-50 to-white rounded-xl px-3.5 py-2.5 border border-stone-100 shadow-[0_1px_3px_rgba(0,0,0,0.03)] hover:-translate-y-0.5 hover:shadow-md transition-all">
+            <span class="flex-shrink-0 w-6 h-6 rounded-full bg-blue-100 flex items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5 text-blue-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+            <span class="font-medium text-[13px] md:text-sm text-stone-700 leading-snug">📱 Prefere aplicativos simples e fáceis de utilizar.</span>
+          </div>
+          <div class="flex items-center gap-2.5 bg-gradient-to-r from-blue-50 to-white rounded-xl px-3.5 py-2.5 border border-stone-100 shadow-[0_1px_3px_rgba(0,0,0,0.03)] hover:-translate-y-0.5 hover:shadow-md transition-all">
+            <span class="flex-shrink-0 w-6 h-6 rounded-full bg-blue-100 flex items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5 text-blue-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+            <span class="font-medium text-[13px] md:text-sm text-stone-700 leading-snug">🔠 Tem dificuldade para enxergar letras pequenas.</span>
+          </div>
+          <div class="flex items-center gap-2.5 bg-gradient-to-r from-blue-50 to-white rounded-xl px-3.5 py-2.5 border border-stone-100 shadow-[0_1px_3px_rgba(0,0,0,0.03)] hover:-translate-y-0.5 hover:shadow-md transition-all">
+            <span class="flex-shrink-0 w-6 h-6 rounded-full bg-blue-100 flex items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5 text-blue-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+            <span class="font-medium text-[13px] md:text-sm text-stone-700 leading-snug">🎁 Quer presentear seus pais ou avós.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 — Bônus exclusivos -->
+    <section class="py-8 px-4 bg-blue-50">
+      <div class="max-w-6xl mx-auto text-center">
+        <span class="inline-block bg-[var(--brand-orange)] text-white text-xs md:text-sm font-bold uppercase px-4 py-1.5 rounded-full mb-2">
+          🎁 Bônus exclusivos
+        </span>
+        <h2 class="text-3xl md:text-5xl font-black mb-8 text-[var(--brand-green)]">
+          Compre agora e receba <br class="hidden md:block">
+          <span class="text-[var(--brand-orange)]">mais 6 bônus!</span>
+        </h2>
+
+        <div class="flex flex-col gap-3 md:gap-4 mb-10 max-w-3xl mx-auto">
+          <div class="relative bg-white rounded-2xl shadow-md overflow-hidden flex items-stretch gap-3 md:gap-5 text-left">
+            <div class="relative flex-shrink-0 bg-white flex items-center justify-center w-28 md:w-40 p-2 md:p-3">
+              <img src="images/bonus-1-desafio-30-dias.jpg" alt="Capa do Bônus 1 — Desafio de 30 Dias" width="1024" height="1024" loading="lazy" decoding="async" class="w-full h-auto max-h-32 md:max-h-40 object-contain">
+            </div>
+            <div class="flex-1 min-w-0 py-4 pr-4 flex flex-col justify-center">
+              <span class="text-[10px] md:text-[11px] font-black uppercase tracking-wide text-[var(--brand-orange)] mb-0.5">BÔNUS 1</span>
+              <h3 class="font-black text-[14px] md:text-[17px] text-blue-700 leading-tight mb-1.5">Desafio de 30 Dias</h3>
+              <p class="text-[12px] md:text-[14px] text-stone-600 leading-snug">Um calendário de atividades para criar uma rotina divertida de passatempos.</p>
+            </div>
+          </div>
+
+          <div class="relative bg-white rounded-2xl shadow-md overflow-hidden flex items-stretch gap-3 md:gap-5 text-left">
+            <div class="relative flex-shrink-0 bg-white flex items-center justify-center w-28 md:w-40 p-2 md:p-3">
+              <img src="images/bonus-2-ditados-populares.jpg" alt="Capa do Bônus 2 — Desafio dos Ditados Populares" width="1024" height="1024" loading="lazy" decoding="async" class="w-full h-auto max-h-32 md:max-h-40 object-contain">
+            </div>
+            <div class="flex-1 min-w-0 py-4 pr-4 flex flex-col justify-center">
+              <span class="text-[10px] md:text-[11px] font-black uppercase tracking-wide text-[var(--brand-orange)] mb-0.5">BÔNUS 2</span>
+              <h3 class="font-black text-[14px] md:text-[17px] text-blue-700 leading-tight mb-1.5">Desafio dos Ditados Populares</h3>
+              <p class="text-[12px] md:text-[14px] text-stone-600 leading-snug">Complete e relembre expressões brasileiras que marcaram gerações.</p>
+            </div>
+          </div>
+
+          <div class="relative bg-white rounded-2xl shadow-md overflow-hidden flex items-stretch gap-3 md:gap-5 text-left">
+            <div class="relative flex-shrink-0 bg-white flex items-center justify-center w-28 md:w-40 p-2 md:p-3">
+              <img src="images/bonus-3-quiz-das-antigas.jpg" alt="Capa do Bônus 3 — Quiz das Antigas" width="1024" height="1024" loading="lazy" decoding="async" class="w-full h-auto max-h-32 md:max-h-40 object-contain">
+            </div>
+            <div class="flex-1 min-w-0 py-4 pr-4 flex flex-col justify-center">
+              <span class="text-[10px] md:text-[11px] font-black uppercase tracking-wide text-[var(--brand-orange)] mb-0.5">BÔNUS 3</span>
+              <h3 class="font-black text-[14px] md:text-[17px] text-blue-700 leading-tight mb-1.5">Quiz das Antigas</h3>
+              <p class="text-[12px] md:text-[14px] text-stone-600 leading-snug">Perguntas sobre músicas, novelas, costumes e acontecimentos de outras décadas.</p>
+            </div>
+          </div>
+
+          <div class="relative bg-white rounded-2xl shadow-md overflow-hidden flex items-stretch gap-3 md:gap-5 text-left">
+            <div class="relative flex-shrink-0 bg-white flex items-center justify-center w-28 md:w-40 p-2 md:p-3">
+              <img src="images/bonus-4-caderno-imprimir.jpg" alt="Capa do Bônus 4 — Caderno de Passatempos para Imprimir" width="1024" height="1024" loading="lazy" decoding="async" class="w-full h-auto max-h-32 md:max-h-40 object-contain">
+            </div>
+            <div class="flex-1 min-w-0 py-4 pr-4 flex flex-col justify-center">
+              <span class="text-[10px] md:text-[11px] font-black uppercase tracking-wide text-[var(--brand-orange)] mb-0.5">BÔNUS 4</span>
+              <h3 class="font-black text-[14px] md:text-[17px] text-blue-700 leading-tight mb-1.5">Caderno de Passatempos para Imprimir</h3>
+              <p class="text-[12px] md:text-[14px] text-stone-600 leading-snug">Uma seleção de atividades para quem também gosta de jogar usando papel e caneta.</p>
+            </div>
+          </div>
+
+          <div class="relative bg-white rounded-2xl shadow-md overflow-hidden flex items-stretch gap-3 md:gap-5 text-left">
+            <div class="relative flex-shrink-0 bg-white flex items-center justify-center w-28 md:w-40 p-2 md:p-3">
+              <img src="images/bonus-5-matematica-antigas.jpg" alt="Capa do Bônus 5 — Desafio de Matemática das Antigas" width="1024" height="1024" loading="lazy" decoding="async" class="w-full h-auto max-h-32 md:max-h-40 object-contain">
+            </div>
+            <div class="flex-1 min-w-0 py-4 pr-4 flex flex-col justify-center">
+              <span class="text-[10px] md:text-[11px] font-black uppercase tracking-wide text-[var(--brand-orange)] mb-0.5">BÔNUS 5</span>
+              <h3 class="font-black text-[14px] md:text-[17px] text-blue-700 leading-tight mb-1.5">Desafio de Matemática das Antigas</h3>
+              <p class="text-[12px] md:text-[14px] text-stone-600 leading-snug">Continhas, desafios numéricos e problemas de raciocínio lógico.</p>
+            </div>
+          </div>
+
+          <div class="relative bg-white rounded-2xl shadow-md overflow-hidden flex items-stretch gap-3 md:gap-5 text-left">
+            <div class="relative flex-shrink-0 bg-white flex items-center justify-center w-28 md:w-40 p-2 md:p-3">
+              <img src="images/bonus-6-caca-palavras-nostalgico.jpg" alt="Capa do Bônus 6 — Especial de Caça-Palavras Nostálgicos" width="1024" height="1024" loading="lazy" decoding="async" class="w-full h-auto max-h-32 md:max-h-40 object-contain">
+            </div>
+            <div class="flex-1 min-w-0 py-4 pr-4 flex flex-col justify-center">
+              <span class="text-[10px] md:text-[11px] font-black uppercase tracking-wide text-[var(--brand-orange)] mb-0.5">BÔNUS 6</span>
+              <h3 class="font-black text-[14px] md:text-[17px] text-blue-700 leading-tight mb-1.5">Especial de Caça-Palavras Nostálgicos</h3>
+              <p class="text-[12px] md:text-[14px] text-stone-600 leading-snug">Caça-palavras com temas que relembram a infância, objetos antigos, brincadeiras e costumes brasileiros.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-[var(--brand-green)] text-white font-black uppercase rounded-2xl py-5 px-6 text-lg md:text-2xl shadow-lg">
+          💚 TODOS OS BÔNUS INCLUSOS NO PLANO COMPLETO!
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 — Escolha seu plano -->
+    <section id="offer" class="py-10 px-4 bg-[#0540A6]">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-3xl md:text-5xl font-black text-center text-white mb-3 uppercase">
+          Escolha seu plano
+        </h2>
+        <p class="text-center text-white/90 text-base md:text-lg font-semibold mb-2">
+          Pagamento único · Acesso imediato pelo WhatsApp
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-8 items-stretch mt-6">
+          <!-- Oferta Básica -->
+          <div class="relative bg-white rounded-xl md:rounded-3xl shadow-xl overflow-hidden flex flex-col border-t-[4px] md:border-t-[10px] border-[var(--brand-orange)] p-5 md:p-8">
+            <div class="flex justify-center mb-3 md:mb-4">
+              <span class="inline-flex items-center gap-1 bg-orange-100 text-[var(--brand-orange)] font-black uppercase text-xs md:text-sm px-3 md:px-4 py-1 md:py-1.5 rounded-full whitespace-nowrap">
+                OFERTA BÁSICA
+              </span>
+            </div>
+            <div class="flex justify-center mb-3 md:mb-4">
+              <img src="images/bons-tempos-capa.jpg" alt="Capa do aplicativo Bons Tempos" width="1024" height="1024" loading="lazy" decoding="async" style="width: 148px; height: 148px; border-radius: 26px; object-fit: cover; box-shadow: 0 10px 24px rgba(5, 64, 166, 0.22);">
+            </div>
+            <h3 class="text-2xl md:text-[1.898rem] font-black text-center text-[var(--brand-orange)] mb-4 md:mb-5 leading-tight">
+              Bons Tempos<br>Essencial
+            </h3>
+            <ul class="space-y-2.5 mb-5 md:mb-6 text-left">
+              <li class="flex items-start gap-2">
+                <svg class="w-5 h-5 md:w-6 md:h-6 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="#16A34A" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+                <span class="font-medium text-sm md:text-[15px] leading-snug text-gray-800">5 modalidades de jogos</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <svg class="w-5 h-5 md:w-6 md:h-6 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="#16A34A" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+                <span class="font-medium text-sm md:text-[15px] leading-snug text-gray-800">+1.000 passatempos</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <svg class="w-5 h-5 md:w-6 md:h-6 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="#16A34A" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+                <span class="font-medium text-sm md:text-[15px] leading-snug text-gray-800">Letras ajustáveis</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <svg class="w-5 h-5 md:w-6 md:h-6 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="#16A34A" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+                <span class="font-medium text-sm md:text-[15px] leading-snug text-gray-800">Sem propagandas</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <svg class="w-5 h-5 md:w-6 md:h-6 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="#16A34A" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+                <span class="font-medium text-sm md:text-[15px] leading-snug text-gray-800">Acesso vitalício</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <svg class="w-5 h-5 md:w-6 md:h-6 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="#16A34A" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+                <span class="font-medium text-sm md:text-[15px] leading-snug text-gray-800">Sem mensalidades</span>
+              </li>
+            </ul>
+            <div class="mt-auto text-center pt-2 md:pt-4">
+              <p class="font-semibold text-sm text-stone-600">Pagamento único</p>
+              <p class="text-4xl md:text-6xl font-black text-[var(--brand-green)] my-1 md:my-2 leading-none">R$ 9,90</p>
+              <a
+                href="https://herogateway.com/c/GFM79F5W/ZRBPVGWM"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-checkout="essencial"
+                class="block w-full mt-3 md:mt-4 bg-[#16A34A] hover:bg-[#15803D] text-white font-black uppercase text-base md:text-xl py-4 md:py-[22px] px-4 md:px-12 rounded-lg md:rounded-xl shadow-lg transition-all animate-pulse-cta"
+              >
+                COMPRAR AGORA
+              </a>
+            </div>
+          </div>
+
+          <!-- Plano Completo -->
+          <div id="super-offer" class="relative bg-white rounded-xl md:rounded-3xl shadow-2xl overflow-hidden flex flex-col border-t-[4px] md:border-t-[10px] border-[var(--brand-orange)] p-5 md:p-8 scroll-mt-4">
+            <span class="absolute top-2 right-2 md:top-3 md:right-3 bg-red-600 text-white font-black uppercase text-[9px] md:text-xs px-2.5 py-1 rounded-full shadow-lg whitespace-nowrap z-10">
+              MELHOR CUSTO-BENEFÍCIO
+            </span>
+            <div class="flex justify-center mb-3 md:mb-4">
+              <span class="inline-flex items-center gap-1 bg-[var(--brand-orange)] text-white font-black uppercase text-xs md:text-sm px-3 md:px-4 py-1 md:py-1.5 rounded-full shadow whitespace-nowrap">
+                🔥 PLANO COMPLETO
+              </span>
+            </div>
+            <div class="flex justify-center mb-3 md:mb-4">
+              <img src="images/bons-tempos-capa.jpg" alt="Capa do aplicativo Bons Tempos" width="1024" height="1024" loading="lazy" decoding="async" style="width: 148px; height: 148px; border-radius: 26px; object-fit: cover; box-shadow: 0 12px 26px rgba(5, 64, 166, 0.28); border: 3px solid #f59e0b;">
+            </div>
+            <h3 class="text-2xl md:text-[1.898rem] font-black text-center text-[var(--brand-orange)] mb-4 md:mb-5 leading-tight">
+              Bons Tempos<br>Completo
+            </h3>
+            <ul class="space-y-2.5 mb-5 md:mb-6 text-left">
+              <li class="flex items-start gap-2">
+                <svg class="w-5 h-5 md:w-6 md:h-6 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="#16A34A" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+                <span class="font-medium text-sm md:text-[15px] leading-snug text-gray-800">10 modalidades de jogos</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <svg class="w-5 h-5 md:w-6 md:h-6 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="#16A34A" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+                <span class="font-medium text-sm md:text-[15px] leading-snug text-gray-800">+5.000 passatempos</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <svg class="w-5 h-5 md:w-6 md:h-6 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="#16A34A" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+                <span class="font-medium text-sm md:text-[15px] leading-snug text-gray-800">Letras ajustáveis</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <svg class="w-5 h-5 md:w-6 md:h-6 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="#16A34A" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+                <span class="font-medium text-sm md:text-[15px] leading-snug text-gray-800">Desafios diários</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <svg class="w-5 h-5 md:w-6 md:h-6 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="#16A34A" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+                <span class="font-medium text-sm md:text-[15px] leading-snug text-gray-800">6 bônus exclusivos</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <svg class="w-5 h-5 md:w-6 md:h-6 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="#16A34A" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+                <span class="font-medium text-sm md:text-[15px] leading-snug text-gray-800">Sem propagandas</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <svg class="w-5 h-5 md:w-6 md:h-6 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="#16A34A" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+                <span class="font-medium text-sm md:text-[15px] leading-snug text-gray-800">Acesso vitalício</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <svg class="w-5 h-5 md:w-6 md:h-6 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="#16A34A" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+                <span class="font-medium text-sm md:text-[15px] leading-snug text-gray-800">Sem mensalidades</span>
+              </li>
+            </ul>
+            <div class="mt-auto text-center pt-2 md:pt-4">
+              <p class="font-semibold text-sm text-stone-600">Pagamento único</p>
+              <p class="text-4xl md:text-6xl font-black text-[var(--brand-green)] my-1 md:my-2 leading-none">R$ 19,90</p>
+              <a
+                id="super-cta"
+                href="https://herogateway.com/c/GFM79F5W?o=7AMXGX3D"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-checkout="completo"
+                class="block w-full mt-3 md:mt-4 bg-[#16A34A] hover:bg-[#15803D] text-white font-black uppercase text-base md:text-xl py-4 md:py-[22px] px-4 md:px-12 rounded-lg md:rounded-xl shadow-lg transition-all scroll-mt-24 animate-pulse-cta"
+              >
+                COMPRAR AGORA
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="max-w-xl mx-auto mt-6">
+          <div class="bg-[#16A34A] text-white rounded-2xl p-4 shadow-lg border-2 border-white/20 flex flex-col items-center text-center gap-2">
+            <img src="images/whatsapp-icon.jpg" alt="WhatsApp" width="56" height="56" loading="lazy" decoding="async" class="flex-shrink-0 w-12 h-12 rounded-full object-cover shadow-md" style="width: 56px; height: 56px; border: 2px solid rgba(255, 255, 255, 0.65);">
+            <div>
+              <p class="font-black text-lg leading-tight">Acesso imediato pelo WhatsApp!</p>
+              <p class="text-white/90 text-sm">Receba as instruções de acesso diretamente no seu celular.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 — Depoimentos -->
+    <section class="py-10 px-4 bg-white">
+      <div class="max-w-3xl mx-auto px-4 text-center">
+        <h2 class="text-2xl md:text-3xl font-black text-[var(--brand-green)] leading-tight">
+          Relembre os bons momentos com os passatempos que marcaram gerações!
+        </h2>
+        <p class="text-foreground/70 mt-2 mb-6">
+          Veja a experiência de quem já está se divertindo com o Bons Tempos.
+        </p>
+        <div class="bt-placeholder rounded-2xl p-6 md:p-8 text-stone-600">
+          <p class="text-sm md:text-base font-medium leading-relaxed">
+            Inserir nesta seção depoimentos e avaliações de clientes reais após o lançamento do aplicativo.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 — Garantia -->
+    <section class="py-6 px-4 bg-[var(--brand-cream)]">
+      <div class="max-w-3xl mx-auto bg-white rounded-3xl overflow-hidden shadow-xl border border-stone-100">
+        <div class="flex flex-col md:flex-row items-center gap-5 p-5 md:p-6">
+          <div class="flex-shrink-0 relative">
+            <div class="absolute inset-0 bg-[var(--brand-orange)]/10 blur-2xl rounded-full"></div>
+            <img src="images/JkRnpY1.png" alt="Selo de garantia de 15 dias" width="112" height="112" loading="lazy" decoding="async" class="relative w-24 h-24 md:w-28 md:h-28">
+          </div>
+          <div class="flex-1 text-center md:text-left">
+            <div class="inline-flex items-center gap-1.5 bg-[var(--brand-green)]/10 text-[var(--brand-green)] text-[11px] font-bold px-2.5 py-1 rounded-full mb-2 uppercase tracking-wide">
+              <span>🛡️</span> Risco Zero
+            </div>
+            <h2 class="text-xl md:text-2xl font-black mb-1.5 text-[var(--brand-green)]">
+              Garantia incondicional de 15 dias
+            </h2>
+            <p class="text-sm md:text-[15px] text-foreground/75 leading-relaxed mb-4">
+              Experimente o Bons Tempos durante 15 dias. Se não ficar satisfeito com o aplicativo, solicite a devolução integral do seu dinheiro.
+            </p>
+            <button
+              type="button"
+              data-scroll-offer
+              class="animate-pulse-cta inline-flex items-center justify-center whitespace-nowrap max-w-full rounded-xl font-extrabold text-white uppercase tracking-tight bg-[#16A34A] hover:bg-[#15803D] transition-all hover:-translate-y-1 hover:shadow-2xl text-[15px] sm:text-lg md:text-xl px-5 sm:px-7 md:px-12 py-4 sm:py-[18px] md:py-[22px]"
+            >
+              QUERO COMPRAR COM SEGURANÇA
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09 — Como você vai receber -->
+    <section class="py-8 px-4 bg-white">
+      <div class="max-w-5xl mx-auto">
+        <h2 class="text-2xl md:text-3xl font-black text-center mb-6 text-[var(--brand-green)]">
+          Como você vai <span class="text-[var(--brand-orange)]">receber</span>
+        </h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+          <div class="group relative bg-gradient-to-br from-[var(--brand-cream)] to-white rounded-2xl p-4 text-center shadow-sm border border-stone-100 hover:-translate-y-1 hover:shadow-lg transition-all">
+            <div class="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-white shadow-sm text-2xl mb-2 group-hover:scale-110 group-hover:rotate-3 transition-transform">📱</div>
+            <h3 class="font-black text-[var(--brand-green)] text-sm md:text-base">No celular</h3>
+            <p class="text-[11px] md:text-xs text-foreground/55 mt-0.5">Jogue onde estiver.</p>
+          </div>
+          <div class="group relative bg-gradient-to-br from-[var(--brand-cream)] to-white rounded-2xl p-4 text-center shadow-sm border border-stone-100 hover:-translate-y-1 hover:shadow-lg transition-all">
+            <div class="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-white shadow-sm text-2xl mb-2 group-hover:scale-110 group-hover:rotate-3 transition-transform">💻</div>
+            <h3 class="font-black text-[var(--brand-green)] text-sm md:text-base">No computador</h3>
+            <p class="text-[11px] md:text-xs text-foreground/55 mt-0.5">Aproveite uma tela maior.</p>
+          </div>
+          <div class="group relative bg-gradient-to-br from-[var(--brand-cream)] to-white rounded-2xl p-4 text-center shadow-sm border border-stone-100 hover:-translate-y-1 hover:shadow-lg transition-all">
+            <div class="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-white shadow-sm text-2xl mb-2 group-hover:scale-110 group-hover:rotate-3 transition-transform">💬</div>
+            <h3 class="font-black text-[var(--brand-green)] text-sm md:text-base">Pelo WhatsApp</h3>
+            <p class="text-[11px] md:text-xs text-foreground/55 mt-0.5">Receba suas instruções de acesso.</p>
+          </div>
+          <div class="group relative bg-gradient-to-br from-[var(--brand-cream)] to-white rounded-2xl p-4 text-center shadow-sm border border-stone-100 hover:-translate-y-1 hover:shadow-lg transition-all">
+            <div class="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-white shadow-sm text-2xl mb-2 group-hover:scale-110 group-hover:rotate-3 transition-transform">⚡</div>
+            <h3 class="font-black text-[var(--brand-green)] text-sm md:text-base">Acesso imediato</h3>
+            <p class="text-[11px] md:text-xs text-foreground/55 mt-0.5">Comece a jogar após a aprovação do pagamento.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 — Dúvidas frequentes -->
+    <section class="py-8 px-4 bg-[var(--brand-cream)]">
+      <div class="max-w-2xl mx-auto">
+        <div class="text-center mb-4">
+          <span class="inline-block text-[11px] font-bold tracking-widest uppercase text-[var(--brand-orange)] mb-1.5">FAQ</span>
+          <h2 class="text-2xl md:text-3xl font-black text-[var(--brand-green)]">Dúvidas frequentes</h2>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-sm border border-stone-100 divide-y divide-stone-100 overflow-hidden" id="faq-list">
+          <div data-faq-item>
+            <button type="button" aria-expanded="true" class="w-full flex items-center justify-between text-left px-4 md:px-5 py-3.5 gap-3 hover:bg-stone-50/60 transition-colors">
+              <span data-faq-q class="font-semibold text-sm md:text-[15px] leading-snug text-[var(--brand-orange)]">Preciso pagar mensalidade?</span>
+              <span data-faq-icon class="flex-shrink-0 w-7 h-7 rounded-full flex items-center justify-center transition-transform duration-300 rotate-180 bg-[var(--brand-orange)] text-white">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </button>
+            <div data-faq-panel class="grid transition-all duration-300 ease-in-out grid-rows-[1fr] opacity-100">
+              <div class="overflow-hidden">
+                <p class="px-4 md:px-5 pb-4 text-sm text-foreground/75 leading-relaxed">Não! Você paga apenas uma vez para ter acesso ao aplicativo.</p>
+              </div>
+            </div>
+          </div>
+
+          <div data-faq-item>
+            <button type="button" aria-expanded="false" class="w-full flex items-center justify-between text-left px-4 md:px-5 py-3.5 gap-3 hover:bg-stone-50/60 transition-colors">
+              <span data-faq-q class="font-semibold text-sm md:text-[15px] leading-snug text-[var(--brand-green)]">O aplicativo é fácil de utilizar?</span>
+              <span data-faq-icon class="flex-shrink-0 w-7 h-7 rounded-full bg-[var(--brand-cream)] flex items-center justify-center text-[var(--brand-green)] transition-transform duration-300">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </button>
+            <div data-faq-panel class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] opacity-0">
+              <div class="overflow-hidden">
+                <p class="px-4 md:px-5 pb-4 text-sm text-foreground/75 leading-relaxed">Sim. A interface foi pensada para ser simples, intuitiva e fácil de navegar.</p>
+              </div>
+            </div>
+          </div>
+
+          <div data-faq-item>
+            <button type="button" aria-expanded="false" class="w-full flex items-center justify-between text-left px-4 md:px-5 py-3.5 gap-3 hover:bg-stone-50/60 transition-colors">
+              <span data-faq-q class="font-semibold text-sm md:text-[15px] leading-snug text-[var(--brand-green)]">Posso aumentar o tamanho das letras?</span>
+              <span data-faq-icon class="flex-shrink-0 w-7 h-7 rounded-full bg-[var(--brand-cream)] flex items-center justify-center text-[var(--brand-green)] transition-transform duration-300">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </button>
+            <div data-faq-panel class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] opacity-0">
+              <div class="overflow-hidden">
+                <p class="px-4 md:px-5 pb-4 text-sm text-foreground/75 leading-relaxed">Sim. Você poderá ajustar o tamanho das letras para jogar com mais conforto.</p>
+              </div>
+            </div>
+          </div>
+
+          <div data-faq-item>
+            <button type="button" aria-expanded="false" class="w-full flex items-center justify-between text-left px-4 md:px-5 py-3.5 gap-3 hover:bg-stone-50/60 transition-colors">
+              <span data-faq-q class="font-semibold text-sm md:text-[15px] leading-snug text-[var(--brand-green)]">O aplicativo tem propagandas?</span>
+              <span data-faq-icon class="flex-shrink-0 w-7 h-7 rounded-full bg-[var(--brand-cream)] flex items-center justify-center text-[var(--brand-green)] transition-transform duration-300">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </button>
+            <div data-faq-panel class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] opacity-0">
+              <div class="overflow-hidden">
+                <p class="px-4 md:px-5 pb-4 text-sm text-foreground/75 leading-relaxed">Não. Você poderá aproveitar seus passatempos sem interrupções de anúncios.</p>
+              </div>
+            </div>
+          </div>
+
+          <div data-faq-item>
+            <button type="button" aria-expanded="false" class="w-full flex items-center justify-between text-left px-4 md:px-5 py-3.5 gap-3 hover:bg-stone-50/60 transition-colors">
+              <span data-faq-q class="font-semibold text-sm md:text-[15px] leading-snug text-[var(--brand-green)]">Funciona em qualquer celular?</span>
+              <span data-faq-icon class="flex-shrink-0 w-7 h-7 rounded-full bg-[var(--brand-cream)] flex items-center justify-center text-[var(--brand-green)] transition-transform duration-300">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </button>
+            <div data-faq-panel class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] opacity-0">
+              <div class="overflow-hidden">
+                <p class="px-4 md:px-5 pb-4 text-sm text-foreground/75 leading-relaxed">A proposta é que funcione em celulares Android e iPhone através do navegador.</p>
+              </div>
+            </div>
+          </div>
+
+          <div data-faq-item>
+            <button type="button" aria-expanded="false" class="w-full flex items-center justify-between text-left px-4 md:px-5 py-3.5 gap-3 hover:bg-stone-50/60 transition-colors">
+              <span data-faq-q class="font-semibold text-sm md:text-[15px] leading-snug text-[var(--brand-green)]">Preciso ter experiência com jogos?</span>
+              <span data-faq-icon class="flex-shrink-0 w-7 h-7 rounded-full bg-[var(--brand-cream)] flex items-center justify-center text-[var(--brand-green)] transition-transform duration-300">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </button>
+            <div data-faq-panel class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] opacity-0">
+              <div class="overflow-hidden">
+                <p class="px-4 md:px-5 pb-4 text-sm text-foreground/75 leading-relaxed">Não. Existem atividades simples e diferentes níveis de dificuldade.</p>
+              </div>
+            </div>
+          </div>
+
+          <div data-faq-item>
+            <button type="button" aria-expanded="false" class="w-full flex items-center justify-between text-left px-4 md:px-5 py-3.5 gap-3 hover:bg-stone-50/60 transition-colors">
+              <span data-faq-q class="font-semibold text-sm md:text-[15px] leading-snug text-[var(--brand-green)]">Posso jogar várias vezes?</span>
+              <span data-faq-icon class="flex-shrink-0 w-7 h-7 rounded-full bg-[var(--brand-cream)] flex items-center justify-center text-[var(--brand-green)] transition-transform duration-300">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </button>
+            <div data-faq-panel class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] opacity-0">
+              <div class="overflow-hidden">
+                <p class="px-4 md:px-5 pb-4 text-sm text-foreground/75 leading-relaxed">Sim! Você poderá repetir seus passatempos favoritos quantas vezes desejar.</p>
+              </div>
+            </div>
+          </div>
+
+          <div data-faq-item>
+            <button type="button" aria-expanded="false" class="w-full flex items-center justify-between text-left px-4 md:px-5 py-3.5 gap-3 hover:bg-stone-50/60 transition-colors">
+              <span data-faq-q class="font-semibold text-sm md:text-[15px] leading-snug text-[var(--brand-green)]">Posso comprar para presentear meus pais ou avós?</span>
+              <span data-faq-icon class="flex-shrink-0 w-7 h-7 rounded-full bg-[var(--brand-cream)] flex items-center justify-center text-[var(--brand-green)] transition-transform duration-300">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </button>
+            <div data-faq-panel class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] opacity-0">
+              <div class="overflow-hidden">
+                <p class="px-4 md:px-5 pb-4 text-sm text-foreground/75 leading-relaxed">Sim! O Bons Tempos também é uma opção de presente digital.</p>
+              </div>
+            </div>
+          </div>
+
+          <div data-faq-item>
+            <button type="button" aria-expanded="false" class="w-full flex items-center justify-between text-left px-4 md:px-5 py-3.5 gap-3 hover:bg-stone-50/60 transition-colors">
+              <span data-faq-q class="font-semibold text-sm md:text-[15px] leading-snug text-[var(--brand-green)]">Como vou receber meu acesso?</span>
+              <span data-faq-icon class="flex-shrink-0 w-7 h-7 rounded-full bg-[var(--brand-cream)] flex items-center justify-center text-[var(--brand-green)] transition-transform duration-300">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </button>
+            <div data-faq-panel class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] opacity-0">
+              <div class="overflow-hidden">
+                <p class="px-4 md:px-5 pb-4 text-sm text-foreground/75 leading-relaxed">Após a aprovação do pagamento, você receberá as instruções de acesso pelo WhatsApp.</p>
+              </div>
+            </div>
+          </div>
+
+          <div data-faq-item>
+            <button type="button" aria-expanded="false" class="w-full flex items-center justify-between text-left px-4 md:px-5 py-3.5 gap-3 hover:bg-stone-50/60 transition-colors">
+              <span data-faq-q class="font-semibold text-sm md:text-[15px] leading-snug text-[var(--brand-green)]">E se eu não gostar?</span>
+              <span data-faq-icon class="flex-shrink-0 w-7 h-7 rounded-full bg-[var(--brand-cream)] flex items-center justify-center text-[var(--brand-green)] transition-transform duration-300">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </button>
+            <div data-faq-panel class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] opacity-0">
+              <div class="overflow-hidden">
+                <p class="px-4 md:px-5 pb-4 text-sm text-foreground/75 leading-relaxed">Você terá 15 dias para solicitar o reembolso integral.</p>
+              </div>
+            </div>
+          </div>
+
+          <div data-faq-item>
+            <button type="button" aria-expanded="false" class="w-full flex items-center justify-between text-left px-4 md:px-5 py-3.5 gap-3 hover:bg-stone-50/60 transition-colors">
+              <span data-faq-q class="font-semibold text-sm md:text-[15px] leading-snug text-[var(--brand-green)]">Por quanto tempo tenho acesso?</span>
+              <span data-faq-icon class="flex-shrink-0 w-7 h-7 rounded-full bg-[var(--brand-cream)] flex items-center justify-center text-[var(--brand-green)] transition-transform duration-300">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </button>
+            <div data-faq-panel class="grid transition-all duration-300 ease-in-out grid-rows-[0fr] opacity-0">
+              <div class="overflow-hidden">
+                <p class="px-4 md:px-5 pb-4 text-sm text-foreground/75 leading-relaxed">O acesso é vitalício, mediante pagamento único.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-6">
+          <button
+            type="button"
+            data-scroll-offer
+            class="animate-pulse-cta inline-flex items-center justify-center rounded-xl font-extrabold text-white uppercase tracking-wide bg-[#16A34A] hover:bg-[#15803D] transition-all hover:-translate-y-1 hover:shadow-2xl text-base md:text-lg px-8 py-5"
+          >
+            QUERO MEUS PASSATEMPOS
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11 — Rodapé -->
+    <footer class="bg-[var(--brand-green-deep)] text-white/80 py-10 px-4 text-center">
+      <p class="font-bold text-white mb-1">Bons Tempos — Passatempos Clássicos</p>
+      <p class="text-sm text-white/80 mb-3">A diversão de antigamente, na palma da sua mão.</p>
+      <p class="text-sm mb-3">© 2026 Bons Tempos. Todos os direitos reservados.</p>
+      <p class="text-xs bt-footer-links">
+        <a href="#">Termos de Uso</a>
+        <span class="mx-2">|</span>
+        <a href="#">Política de Privacidade</a>
+        <span class="mx-2">|</span>
+        <a href="#">Suporte</a>
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      document.querySelectorAll('[data-scroll-offer]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var target = document.getElementById('offer');
+          if (target) {
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+      });
+
+      document.querySelectorAll('[data-faq-item]').forEach(function (item) {
+        var btn = item.querySelector('button');
+        var q = item.querySelector('[data-faq-q]');
+        var icon = item.querySelector('[data-faq-icon]');
+        var panel = item.querySelector('[data-faq-panel]');
+        if (!btn || !q || !icon || !panel) return;
+
+        btn.addEventListener('click', function () {
+          var isOpen = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', String(!isOpen));
+
+          if (isOpen) {
+            q.classList.remove('text-[var(--brand-orange)]');
+            q.classList.add('text-[var(--brand-green)]');
+            icon.classList.remove('rotate-180', 'bg-[var(--brand-orange)]', 'text-white');
+            icon.classList.add('bg-[var(--brand-cream)]', 'text-[var(--brand-green)]');
+            panel.classList.remove('grid-rows-[1fr]', 'opacity-100');
+            panel.classList.add('grid-rows-[0fr]', 'opacity-0');
+          } else {
+            q.classList.remove('text-[var(--brand-green)]');
+            q.classList.add('text-[var(--brand-orange)]');
+            icon.classList.remove('bg-[var(--brand-cream)]', 'text-[var(--brand-green)]');
+            icon.classList.add('rotate-180', 'bg-[var(--brand-orange)]', 'text-white');
+            panel.classList.remove('grid-rows-[0fr]', 'opacity-0');
+            panel.classList.add('grid-rows-[1fr]', 'opacity-100');
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

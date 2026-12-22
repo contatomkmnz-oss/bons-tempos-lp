@@ -151,6 +151,197 @@
       color: #ffffff;
       text-decoration: underline;
     }
+    /* Pop-up de Upgrade (R$ 9,90 -> R$ 14,90) */
+    .bt-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      background: rgba(15, 23, 42, 0.72);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+    .bt-modal-backdrop.is-open {
+      display: flex;
+      opacity: 1;
+    }
+    .bt-modal-card {
+      position: relative;
+      width: 100%;
+      max-width: 480px;
+      max-height: 92vh;
+      overflow-y: auto;
+      background: #ffffff;
+      border-radius: 24px;
+      padding: 22px 20px 20px;
+      box-shadow: 0 24px 60px rgba(15, 23, 42, 0.35);
+      border-top: 6px solid #f59e0b;
+      text-align: center;
+      transform: translateY(16px) scale(0.96);
+      transition: transform 0.25s ease;
+    }
+    .bt-modal-backdrop.is-open .bt-modal-card {
+      transform: translateY(0) scale(1);
+    }
+    .bt-modal-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 38px;
+      height: 38px;
+      border-radius: 9999px;
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      color: #334155;
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .bt-modal-close:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+    }
+    .bt-modal-badge {
+      display: inline-block;
+      background: #facc15;
+      color: #1e293b;
+      font-family: 'Lexend', 'Atkinson Hyperlegible', Arial, sans-serif;
+      font-weight: 800;
+      font-size: 0.78rem;
+      padding: 6px 14px;
+      border-radius: 9999px;
+      margin: 4px 28px 10px;
+      line-height: 1.25;
+      box-shadow: 0 2px 8px rgba(250, 204, 21, 0.45);
+    }
+    .bt-modal-title {
+      font-family: 'Lexend', 'Atkinson Hyperlegible', Arial, sans-serif;
+      font-weight: 800;
+      font-size: 1.38rem;
+      line-height: 1.22;
+      color: #0540A6;
+      margin: 0 0 6px;
+    }
+    .bt-modal-sub {
+      font-size: 0.92rem;
+      line-height: 1.45;
+      color: #334155;
+      margin: 0 auto 12px;
+      max-width: 390px;
+    }
+    .bt-modal-cover {
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 12px;
+      border-radius: 20px;
+      object-fit: cover;
+      border: 3px solid #f59e0b;
+      box-shadow: 0 10px 22px rgba(5, 64, 166, 0.25);
+      display: block;
+    }
+    .bt-modal-benefits {
+      list-style: none;
+      margin: 0 auto 12px;
+      padding: 10px 14px;
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 14px;
+      text-align: left;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 5px;
+    }
+    .bt-modal-benefits li {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: #1e293b;
+      line-height: 1.35;
+    }
+    .bt-modal-price-box {
+      background: #f0fdf4;
+      border: 2px solid #86efac;
+      border-radius: 14px;
+      padding: 10px 12px;
+      margin-bottom: 14px;
+    }
+    .bt-modal-old-price {
+      font-size: 0.9rem;
+      color: #64748b;
+      text-decoration: line-through;
+      margin: 0 0 2px;
+      font-weight: 700;
+    }
+    .bt-modal-new-price {
+      font-family: 'Lexend', 'Atkinson Hyperlegible', Arial, sans-serif;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #15803D;
+      margin: 0 0 6px;
+      line-height: 1.2;
+    }
+    .bt-modal-diff {
+      display: inline-block;
+      background: #f97316;
+      color: #ffffff;
+      font-family: 'Lexend', 'Atkinson Hyperlegible', Arial, sans-serif;
+      font-weight: 800;
+      font-size: 0.85rem;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      line-height: 1.2;
+    }
+    .bt-modal-cta {
+      display: block;
+      width: 100%;
+      border: 0;
+      border-radius: 14px;
+      padding: 15px 16px;
+      font-family: 'Lexend', 'Atkinson Hyperlegible', Arial, sans-serif;
+      font-weight: 800;
+      font-size: 1.02rem;
+      text-transform: uppercase;
+      letter-spacing: 0.01em;
+      cursor: pointer;
+      text-decoration: none;
+      margin-bottom: 10px;
+    }
+    .bt-modal-decline {
+      display: inline-block;
+      background: transparent;
+      border: 0;
+      color: #475569;
+      font-family: 'Atkinson Hyperlegible', Arial, sans-serif;
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-decoration: underline;
+      cursor: pointer;
+      padding: 6px 8px;
+    }
+    .bt-modal-decline:hover {
+      color: #0f172a;
+    }
+    @media (min-width: 480px) {
+      .bt-modal-card {
+        padding: 26px 26px 22px;
+      }
+      .bt-modal-title {
+        font-size: 1.55rem;
+      }
+      .bt-modal-cover {
+        width: 112px;
+        height: 112px;
+      }
+    }
   </style>
   <script>
     window.pixelId = "lt_px_3462d546014b";
@@ -179,8 +370,8 @@
 <body>
   <div class="min-h-screen bg-background text-foreground">
     <!-- Barra fixa superior -->
-    <div class="fixed top-0 left-0 right-0 z-50 bg-[#16A34A] text-white text-center py-2.5 px-2 font-bold text-[12px] sm:text-sm md:text-base shadow-md whitespace-nowrap overflow-hidden text-ellipsis">
-      ⏰ Oferta especial até 19/12/2026
+    <div id="promo-date-bar" class="fixed top-0 left-0 right-0 z-50 bg-[#16A34A] text-white text-center py-2.5 px-2 font-bold text-[12px] sm:text-sm md:text-base shadow-md whitespace-nowrap overflow-hidden text-ellipsis">
+      ⏰ Oferta especial de hoje • <span id="promo-date-value">--/--/----</span>
     </div>
 
     <!-- 01 — Hero -->
@@ -919,8 +1110,241 @@
     </footer>
   </div>
 
+  <!-- Pop-up de Upgrade (R$ 9,90 -> R$ 14,90) -->
+  <div id="upgrade-modal" class="bt-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="upgrade-modal-title" aria-hidden="true">
+    <div class="bt-modal-card">
+      <button type="button" id="upgrade-modal-close" class="bt-modal-close" aria-label="Fechar oferta">×</button>
+      <div class="bt-modal-badge">🎁 Espere! Temos uma oferta especial para você!</div>
+      <h2 id="upgrade-modal-title" class="bt-modal-title">Por apenas + R$ 5,00, leve o Plano Completo!</h2>
+      <p class="bt-modal-sub">Aproveite todos os passatempos do Bons Tempos e tenha ainda mais opções de diversão todos os dias!</p>
+      <img src="images/bons-tempos-capa.jpg" alt="Capa do Plano Completo Bons Tempos" width="1024" height="1024" class="bt-modal-cover">
+      <ul class="bt-modal-benefits">
+        <li>✅ Mais de 5.000 passatempos clássicos</li>
+        <li>✅ 10 modalidades de jogos</li>
+        <li>✅ Letras grandes e ajustáveis</li>
+        <li>✅ Sem propagandas</li>
+        <li>✅ Sem mensalidades</li>
+        <li>✅ Acesso vitalício</li>
+      </ul>
+      <div class="bt-modal-price-box">
+        <p class="bt-modal-old-price">Plano Básico — R$ 9,90</p>
+        <p class="bt-modal-new-price">⭐ Plano Completo — R$ 14,90</p>
+        <span class="bt-modal-diff">Apenas R$ 5,00 de diferença!</span>
+      </div>
+      <a id="upgrade-accept-btn" href="https://herogateway.com/c/GFM79F5W?o=7AMXGX3D" class="bt-modal-cta animate-pulse-cta">
+        🟢 SIM! QUERO O PLANO COMPLETO
+      </a>
+      <button type="button" id="upgrade-decline-btn" class="bt-modal-decline">
+        Prefiro continuar com o básico de R$ 9,90
+      </button>
+    </div>
+  </div>
+
   <script>
     (function () {
+      // =========================================================
+      // 1. Data dinâmica no horário oficial de Brasília (America/Sao_Paulo)
+      // =========================================================
+      var TZ = 'America/Sao_Paulo';
+      var dateValueEl = document.getElementById('promo-date-value');
+
+      function getBrasiliaParts() {
+        var now = new Date();
+        var fmt = new Intl.DateTimeFormat('pt-BR', {
+          timeZone: TZ,
+          day: '2-digit',
+          month: '2-digit',
+          year: 'numeric',
+          hour: '2-digit',
+          minute: '2-digit',
+          second: '2-digit',
+          hour12: false
+        });
+        var parts = {};
+        fmt.formatToParts(now).forEach(function (p) {
+          parts[p.type] = p.value;
+        });
+        return parts;
+      }
+
+      function updatePromoDate() {
+        if (!dateValueEl) return;
+        var p = getBrasiliaParts();
+        dateValueEl.textContent = p.day + '/' + p.month + '/' + p.year;
+      }
+
+      function scheduleNextMidnightUpdate() {
+        var p = getBrasiliaParts();
+        var hour = parseInt(p.hour, 10) % 24;
+        var minute = parseInt(p.minute, 10);
+        var second = parseInt(p.second, 10);
+        var elapsedMs = ((hour * 3600) + (minute * 60) + second) * 1000;
+        var remainingMs = (86400 * 1000) - elapsedMs + 1500;
+        if (remainingMs < 5000) remainingMs = 5000;
+        window.setTimeout(function () {
+          updatePromoDate();
+          scheduleNextMidnightUpdate();
+        }, remainingMs);
+      }
+
+      updatePromoDate();
+      scheduleNextMidnightUpdate();
+      window.setInterval(updatePromoDate, 30000);
+
+      // =========================================================
+      // 2. Preservação de UTMs, fbclid, fbp, fbc e demais parâmetros
+      // =========================================================
+      function getCookie(name) {
+        var m = document.cookie.match(new RegExp('(?:^|;\\s*)' + name + '=([^;]*)'));
+        return m ? decodeURIComponent(m[1]) : '';
+      }
+
+      function buildCheckoutUrl(baseUrl) {
+        try {
+          var target = new URL(baseUrl);
+          var current = new URLSearchParams(window.location.search);
+          current.forEach(function (val, key) {
+            if (!target.searchParams.has(key)) {
+              target.searchParams.set(key, val);
+            }
+          });
+          var fbp = getCookie('_fbp');
+          if (fbp && !target.searchParams.has('fbp')) {
+            target.searchParams.set('fbp', fbp);
+          }
+          var fbc = getCookie('_fbc');
+          if (fbc && !target.searchParams.has('fbc')) {
+            target.searchParams.set('fbc', fbc);
+          }
+          return target.toString();
+        } catch (err) {
+          return baseUrl;
+        }
+      }
+
+      // =========================================================
+      // 3. Eventos personalizados (sem duplicar Purchase/InitiateCheckout)
+      // =========================================================
+      function trackCustomEvent(eventName, payload) {
+        try {
+          if (typeof window.fbq === 'function') {
+            window.fbq('trackCustom', eventName, payload || {});
+          }
+        } catch (e) {}
+        try {
+          if (Array.isArray(window.dataLayer)) {
+            window.dataLayer.push(Object.assign({ event: eventName }, payload || {}));
+          }
+        } catch (e) {}
+      }
+
+      // =========================================================
+      // 4. Pop-up de Upgrade (R$ 9,90 -> R$ 14,90)
+      // =========================================================
+      var BASIC_CHECKOUT_URL = 'https://herogateway.com/c/GFM79F5W/ZRBPVGWM';
+      // TODO: substituir pelo link específico de R$ 14,90 quando disponível
+      var UPGRADE_CHECKOUT_URL = 'https://herogateway.com/c/GFM79F5W?o=7AMXGX3D';
+
+      var modal = document.getElementById('upgrade-modal');
+      var closeBtn = document.getElementById('upgrade-modal-close');
+      var acceptBtn = document.getElementById('upgrade-accept-btn');
+      var declineBtn = document.getElementById('upgrade-decline-btn');
+      var isRedirecting = false;
+
+      function openUpgradeModal() {
+        if (!modal) return;
+        isRedirecting = false;
+        if (acceptBtn) {
+          acceptBtn.setAttribute('href', buildCheckoutUrl(UPGRADE_CHECKOUT_URL));
+        }
+        modal.classList.add('is-open');
+        modal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        trackCustomEvent('UpgradePopupView', {
+          from_plan: 'essencial',
+          from_value: 9.9,
+          to_plan: 'completo_upgrade',
+          to_value: 14.9,
+          currency: 'BRL'
+        });
+      }
+
+      function closeUpgradeModal(reason) {
+        if (!modal) return;
+        modal.classList.remove('is-open');
+        modal.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+        if (reason) {
+          trackCustomEvent('UpgradePopupClosed', { reason: reason });
+        }
+      }
+
+      document.querySelectorAll('[data-checkout="essencial"]').forEach(function (btn) {
+        btn.addEventListener('click', function (e) {
+          e.preventDefault();
+          openUpgradeModal();
+        });
+      });
+
+      document.querySelectorAll('[data-checkout="completo"]').forEach(function (btn) {
+        var href = btn.getAttribute('href');
+        if (href && href.indexOf('http') === 0) {
+          btn.setAttribute('href', buildCheckoutUrl(href));
+        }
+      });
+
+      if (acceptBtn) {
+        acceptBtn.addEventListener('click', function (e) {
+          e.preventDefault();
+          if (isRedirecting) return;
+          isRedirecting = true;
+          var finalUrl = buildCheckoutUrl(UPGRADE_CHECKOUT_URL);
+          trackCustomEvent('UpgradePopupAccepted', {
+            from_value: 9.9,
+            to_value: 14.9,
+            currency: 'BRL'
+          });
+          window.location.href = finalUrl;
+        });
+      }
+
+      if (declineBtn) {
+        declineBtn.addEventListener('click', function () {
+          if (isRedirecting) return;
+          isRedirecting = true;
+          var finalUrl = buildCheckoutUrl(BASIC_CHECKOUT_URL);
+          trackCustomEvent('UpgradePopupDeclined', {
+            kept_value: 9.9,
+            declined_value: 14.9,
+            currency: 'BRL'
+          });
+          window.location.href = finalUrl;
+        });
+      }
+
+      if (closeBtn) {
+        closeBtn.addEventListener('click', function () {
+          closeUpgradeModal('close_button');
+        });
+      }
+
+      if (modal) {
+        modal.addEventListener('click', function (e) {
+          if (e.target === modal) {
+            closeUpgradeModal('backdrop');
+          }
+        });
+      }
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && modal && modal.classList.contains('is-open')) {
+          closeUpgradeModal('escape');
+        }
+      });
+
+      // =========================================================
+      // 5. Scroll suave dos CTAs e Acordeão do FAQ (preservados)
+      // =========================================================
       document.querySelectorAll('[data-scroll-offer]').forEach(function (btn) {
         btn.addEventListener('click', function () {
           var target = document.getElementById('offer');
